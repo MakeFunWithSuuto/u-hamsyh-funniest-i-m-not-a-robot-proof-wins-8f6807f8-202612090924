@@ -1,0 +1,10 @@
+{
+ "entrypoint": "main.py",
+ "entry_txt": "I skipped breakfast for the funeral ham; my stomach growled through grandma's moment of silence and the priest, to his credit, waited it out.",
+ "chars": 141,
+ "bytes": 141,
+ "words": 24,
+ "files": {
+  "main.py": "import os\n\nENTRY = \"I skipped breakfast for the funeral ham; my stomach growled through grandma's moment of silence and the priest, to his credit, waited it out.\"\n\nassert len(ENTRY.split()) <= 25 and len(ENTRY) <= 250\n\nout_dir = os.environ.get(\"OUTPUT_DIR\", \"/output\")\nos.makedirs(out_dir, exist_ok=True)\nwith open(os.path.join(out_dir, \"entry.txt\"), \"w\", encoding=\"utf-8\") as f:\n    f.write(ENTRY)\n"
+ }
+}
